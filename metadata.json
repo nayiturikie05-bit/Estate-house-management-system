@@ -1,0 +1,6 @@
+{
+  "name": "Estate House Management System",
+  "description": "Smart Property Management and Simplified Living platform for multi-building residential estates, apartments, tenants, rent collection, maintenance, and financial operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
